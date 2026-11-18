@@ -1,0 +1,50 @@
+{
+  "category": "crimsonrevelations:revelations",
+  "name": "research.crimsonrevelations.chameleon_infusion.title",
+  "parents": [
+    "crimsonrevelations:beheading_infusion"
+  ],
+  "column": 6,
+  "row": 2,
+  "icons": [
+    "thaumaturge:nugget_quicksilver"
+  ],
+  "stages": [
+    {
+      "text": "research.crimsonrevelations.chameleon_infusion.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:infusion",
+          "amount": 1
+        },
+        {
+          "type": "observation",
+          "category": "thaumaturge:infusion",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.crimsonrevelations.chameleon_infusion.stage_1",
+      "recipes": [
+        "crimsonrevelations:infusion_enchanting/chameleon"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:cognitio",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:permutatio",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 2
+    }
+  ],
+  "complexity": 2
+}

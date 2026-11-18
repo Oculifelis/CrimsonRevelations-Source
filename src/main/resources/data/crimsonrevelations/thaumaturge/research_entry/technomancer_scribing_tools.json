@@ -1,0 +1,54 @@
+{
+  "category": "crimsonrevelations:revelations",
+  "name": "research.crimsonrevelations.technomancer_scribing_tools.title",
+  "parents": [
+    "crimsonrevelations:crimson_revelations",
+    "thaumaturge:base_auromancy"
+  ],
+  "column": 3,
+  "row": 2,
+  "icons": [
+    "crimsonrevelations:technomancer_scribing_tools"
+  ],
+  "stages": [
+    {
+      "text": "research.crimsonrevelations.technomancer_scribing_tools.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:auromancy",
+          "amount": 1
+        },
+        {
+          "type": "observation",
+          "category": "thaumaturge:auromancy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.crimsonrevelations.technomancer_scribing_tools.stage_1",
+      "recipes": [
+        "crimsonrevelations:arcane/technomancer_scribing_tools"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:cognitio",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:instrumentum",
+      "amount": 2
+    }
+  ],
+  "complexity": 1,
+  "meta": [
+    "round"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "crimsonrevelations:ancient_crimson"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "crimsonrevelations:ancient_crimson"
+      }
+    ]
+  }
+}

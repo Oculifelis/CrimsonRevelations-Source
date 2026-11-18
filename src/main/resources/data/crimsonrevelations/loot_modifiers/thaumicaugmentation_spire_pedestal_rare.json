@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_table",
+  "table": "crimsonrevelations:thaumicaugmentation/spire_pedestal_rare",
+  "conditions": [
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "thaumicaugmentation:chests/spire_pedestal_rare"
+    }
+  ]
+}

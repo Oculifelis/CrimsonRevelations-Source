@@ -1,0 +1,18 @@
+{
+  "category": "crimsonrevelations:revelations",
+  "name": "research.crimsonrevelations.scanned/cultist_archer.title",
+  "column": -2,
+  "row": 0,
+  "meta": [
+    "hex",
+    "hidden"
+  ],
+  "icons": [
+    "crimsonrevelations:cultist_archer_spawn_egg"
+  ],
+  "stages": [
+    {
+      "text": "research.crimsonrevelations.scanned/cultist_archer.stage_0"
+    }
+  ]
+}

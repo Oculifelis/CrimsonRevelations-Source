@@ -1,0 +1,22 @@
+{
+  "values": {
+    "crimsonrevelations:overgrown_taintacle": [
+      {
+        "aspect": "thaumaturge:vitium",
+        "amount": 30
+      },
+      {
+        "aspect": "thaumaturge:alienis",
+        "amount": 30
+      },
+      {
+        "aspect": "thaumaturge:aversio",
+        "amount": 30
+      },
+      {
+        "aspect": "thaumaturge:herba",
+        "amount": 30
+      }
+    ]
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "category": "crimsonrevelations:revelations",
+  "name": "research.crimsonrevelations.crimson_blade.title",
+  "parents": [
+    "crimsonrevelations:basic_crimson_weaponry",
+    "thaumaturge:base_eldritch"
+  ],
+  "column": 6,
+  "row": -1,
+  "icons": [
+    "thaumaturge:crimson_blade"
+  ],
+  "stages": [
+    {
+      "text": "research.crimsonrevelations.crimson_blade.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:infusion",
+          "amount": 1
+        },
+        {
+          "type": "observation",
+          "category": "thaumaturge:infusion",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.crimsonrevelations.crimson_blade.stage_1",
+      "recipes": [
+        "crimsonrevelations:infusion/crimson_blade"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:aversio",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:mortuus",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:alienis",
+      "amount": 3
+    }
+  ],
+  "complexity": 3,
+  "meta": [
+    "hidden"
+  ]
+}

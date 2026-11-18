@@ -1,0 +1,54 @@
+{
+  "category": "crimsonrevelations:revelations",
+  "name": "research.crimsonrevelations.sanitation_scribing_tools.title",
+  "parents": [
+    "crimsonrevelations:technomancer_scribing_tools",
+    "thaumaturge:sane_soap"
+  ],
+  "column": 4,
+  "row": 1,
+  "icons": [
+    "crimsonrevelations:sanitation_scribing_tools"
+  ],
+  "stages": [
+    {
+      "text": "research.crimsonrevelations.sanitation_scribing_tools.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:auromancy",
+          "amount": 1
+        },
+        {
+          "type": "observation",
+          "category": "thaumaturge:auromancy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.crimsonrevelations.sanitation_scribing_tools.stage_1",
+      "recipes": [
+        "crimsonrevelations:arcane/sanitation_scribing_tools"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:cognitio",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:alkimia",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:tenebrae",
+      "amount": 2
+    }
+  ],
+  "complexity": 1,
+  "meta": [
+    "round"
+  ]
+}

@@ -1,0 +1,12 @@
+.gradle/
+build/
+run/
+libs/*.jar
+*.log
+.idea/
+out/
+dist/
+build.log
+server-boot.log
+run_client.log*
+tools/reference/

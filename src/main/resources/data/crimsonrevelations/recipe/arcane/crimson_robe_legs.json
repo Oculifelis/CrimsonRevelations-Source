@@ -1,0 +1,22 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [],
+  "key": {
+    "P": "crimsonrevelations:crimson_plate",
+    "F": "crimsonrevelations:crimson_fabric",
+    "B": "thaumaturge:girdle_mundane"
+  },
+  "pattern": [
+    "PBP",
+    "F F",
+    "F F"
+  ],
+  "research": {
+    "entry": "crimsonrevelations:basic_crimson_armory",
+    "stage": 0
+  },
+  "result": {
+    "id": "thaumaturge:crimson_robe_legs"
+  },
+  "vis": 40
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "crimsonrevelations:item/execution_axe"
+  }
+}

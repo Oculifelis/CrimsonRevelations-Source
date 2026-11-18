@@ -1,0 +1,42 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+authors="Oculifelis (port to Thaumaturge); IcarussOne, ACGaming, PessiMysterio, fakeginkgo, John_Carver (New Crimson Revelations); MobiusFlip (Crimson Revelations)"
+credits="Port of New Crimson Revelations 1.6.0 (Thaumcraft 6) by IcarussOne and the Thaumic Modding Team, CC BY-NC-SA 4.0, itself continuing MobiusFlip's Crimson Revelations (MIT). No original textures, models or sounds are used (they are All Rights Reserved); all art is new. Thaumaturge by Leclowndu93150 and contributors."
+description='''
+A port of New Crimson Revelations (Thaumcraft 6 addon) to Thaumaturge on NeoForge 26.1.2: research more about the Crimson Cult.
+Phase 1: the Revelations research tab, the cult's fabric and plate, its sword, and recipes for the cult's gear.
+'''
+
+[[mixins]]
+config="crimsonrevelations.mixins.json"
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="[26.1.2.71,)"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.${mod_id}]]
+    modId="thaumaturge"
+    type="required"
+    versionRange="${thaumaturge_version_range}"
+    ordering="AFTER"
+    side="BOTH"
+[[dependencies.${mod_id}]]
+    modId="jei"
+    type="optional"
+    versionRange="[29,)"
+    ordering="NONE"
+    side="CLIENT"

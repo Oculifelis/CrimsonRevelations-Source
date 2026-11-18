@@ -1,0 +1,50 @@
+{
+  "category": "crimsonrevelations:revelations",
+  "name": "research.crimsonrevelations.basic_crimson_weaponry.title",
+  "parents": [
+    "crimsonrevelations:basic_crimson_armory"
+  ],
+  "column": 4,
+  "row": -1,
+  "icons": [
+    "crimsonrevelations:crimson_sword"
+  ],
+  "stages": [
+    {
+      "text": "research.crimsonrevelations.basic_crimson_weaponry.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        },
+        {
+          "type": "observation",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.crimsonrevelations.basic_crimson_weaponry.stage_1",
+      "recipes": [
+        "crimsonrevelations:arcane/crimson_sword"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:aversio",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:metallum",
+      "amount": 2
+    },
+    {
+      "aspect": "thaumaturge:humanus",
+      "amount": 2
+    }
+  ],
+  "complexity": 1
+}
