@@ -1,0 +1,51 @@
+{
+  "category": "sanguinerevelations:revelations",
+  "name": "research.sanguinerevelations.focus_blinding_flash.title",
+  "parents": [
+    "sanguinerevelations:dark_auromancy",
+    "thaumaturge:focus_heal"
+  ],
+  "column": -1,
+  "row": -5,
+  "icons": [
+    "focus:sanguinerevelations:blinding_flash"
+  ],
+  "stages": [
+    {
+      "text": "research.sanguinerevelations.focus_blinding_flash.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:auromancy",
+          "amount": 2
+        },
+        {
+          "type": "observation",
+          "category": "thaumaturge:auromancy",
+          "amount": 2
+        }
+      ],
+      "required_research": [
+        "thaumaturge:scanned/aspect/thaumaturge/lux"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:lux",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:sensus",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:aversio",
+      "amount": 2
+    }
+  ],
+  "complexity": 2,
+  "meta": [
+    "reverse"
+  ]
+}

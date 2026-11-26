@@ -101,7 +101,7 @@
                     "entries": [
                       {
                         "type": "minecraft:item",
-                        "name": "crimsonrevelations:crimson_sword"
+                        "name": "sanguinerevelations:crimson_sword"
                       }
                     ],
                     "rolls": 1.0

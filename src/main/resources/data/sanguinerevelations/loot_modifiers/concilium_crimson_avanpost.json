@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "thaumaturgicconcilium"
+    }
+  ],
+  "type": "neoforge:add_table",
+  "table": "sanguinerevelations:finds/concilium_crimson_avanpost",
+  "conditions": [
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "thaumaturgicconcilium:chests/crimson_avanpost"
+    }
+  ]
+}

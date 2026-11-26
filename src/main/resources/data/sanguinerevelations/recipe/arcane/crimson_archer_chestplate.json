@@ -1,0 +1,28 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [],
+  "key": {
+    "P": {
+      "item": "sanguinerevelations:crimson_plate"
+    },
+    "F": {
+      "item": "sanguinerevelations:crimson_fabric"
+    },
+    "E": {
+      "item": "sanguinerevelations:embellished_crimson_fabric"
+    }
+  },
+  "pattern": [
+    "P P",
+    "FEF",
+    "FPF"
+  ],
+  "research": {
+    "entry": "sanguinerevelations:basic_crimson_armory",
+    "stage": 0
+  },
+  "result": {
+    "id": "sanguinerevelations:crimson_archer_chestplate"
+  },
+  "vis": 50
+}

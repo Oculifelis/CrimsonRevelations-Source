@@ -1,0 +1,33 @@
+{
+  "background": "sanguinerevelations:textures/gui/research_back.png",
+  "formula": [
+    {
+      "aspect": "thaumaturge:humanus",
+      "amount": 20
+    },
+    {
+      "aspect": "thaumaturge:alienis",
+      "amount": 10
+    },
+    {
+      "aspect": "thaumaturge:tenebrae",
+      "amount": 10
+    },
+    {
+      "aspect": "thaumaturge:aversio",
+      "amount": 10
+    },
+    {
+      "aspect": "thaumaturge:mortuus",
+      "amount": 5
+    },
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 5
+    }
+  ],
+  "icon": "sanguinerevelations:textures/misc/category_icon.png",
+  "index": 14,
+  "overlay_background": "thaumaturge:textures/gui/gui_research_back_over.png",
+  "required_research": "thaumaturge:crimson_rites"
+}

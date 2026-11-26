@@ -1,0 +1,20 @@
+{
+  "type": "thaumaturge:arcane_workbench_shapeless",
+  "crystals": [],
+  "ingredients": [
+    {
+      "item": "sanguinerevelations:crimson_fabric"
+    },
+    {
+      "item": "sanguinerevelations:crimson_plate"
+    }
+  ],
+  "research": {
+    "entry": "sanguinerevelations:sanguine_revelations",
+    "stage": 0
+  },
+  "result": {
+    "id": "sanguinerevelations:embellished_crimson_fabric"
+  },
+  "vis": 10
+}

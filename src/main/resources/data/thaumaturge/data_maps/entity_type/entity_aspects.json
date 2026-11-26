@@ -1,6 +1,6 @@
 {
   "values": {
-    "crimsonrevelations:overgrown_taintacle": [
+    "sanguinerevelations:overgrown_taintacle": [
       {
         "aspect": "thaumaturge:vitium",
         "amount": 30
@@ -16,6 +16,20 @@
       {
         "aspect": "thaumaturge:herba",
         "amount": 30
+      }
+    ],
+    "sanguinerevelations:cultist_archer": [
+      {
+        "aspect": "thaumaturge:alienis",
+        "amount": 5
+      },
+      {
+        "aspect": "thaumaturge:humanus",
+        "amount": 15
+      },
+      {
+        "aspect": "thaumaturge:aversio",
+        "amount": 5
       }
     ]
   }

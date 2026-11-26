@@ -1,0 +1,21 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [],
+  "key": {
+    "F": {
+      "item": "sanguinerevelations:crimson_fabric"
+    }
+  },
+  "pattern": [
+    "FFF",
+    "F F"
+  ],
+  "research": {
+    "entry": "sanguinerevelations:basic_crimson_armory",
+    "stage": 0
+  },
+  "result": {
+    "id": "thaumaturge:crimson_robe_helm"
+  },
+  "vis": 25
+}

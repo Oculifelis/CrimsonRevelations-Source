@@ -1,0 +1,61 @@
+{
+  "category": "sanguinerevelations:revelations",
+  "name": "research.sanguinerevelations.basic_crimson_armory.title",
+  "parents": [
+    "sanguinerevelations:sanguine_revelations",
+    "thaumaturge:base_artifice",
+    "thaumaturge:metallurgy"
+  ],
+  "column": 2,
+  "row": -1,
+  "icons": [
+    "thaumaturge:crimson_plate_chest"
+  ],
+  "stages": [
+    {
+      "text": "research.sanguinerevelations.basic_crimson_armory.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        },
+        {
+          "type": "observation",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.sanguinerevelations.basic_crimson_armory.stage_1",
+      "recipes": [
+        "sanguinerevelations:arcane/crimson_plate_helm",
+        "sanguinerevelations:arcane/crimson_plate_chest",
+        "sanguinerevelations:arcane/crimson_plate_legs",
+        "sanguinerevelations:arcane/crimson_robe_helm",
+        "sanguinerevelations:arcane/crimson_robe_chest",
+        "sanguinerevelations:arcane/crimson_robe_legs",
+        "sanguinerevelations:arcane/crimson_boots",
+        "sanguinerevelations:arcane/crimson_archer_helmet",
+        "sanguinerevelations:arcane/crimson_archer_chestplate",
+        "sanguinerevelations:arcane/crimson_archer_leggings"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:metallum",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:praemunio",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:humanus",
+      "amount": 2
+    }
+  ],
+  "complexity": 2
+}

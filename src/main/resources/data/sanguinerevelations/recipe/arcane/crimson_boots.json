@@ -1,0 +1,24 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [],
+  "key": {
+    "P": {
+      "item": "sanguinerevelations:crimson_plate"
+    },
+    "F": {
+      "item": "sanguinerevelations:crimson_fabric"
+    }
+  },
+  "pattern": [
+    "F F",
+    "P P"
+  ],
+  "research": {
+    "entry": "sanguinerevelations:basic_crimson_armory",
+    "stage": 0
+  },
+  "result": {
+    "id": "thaumaturge:crimson_boots"
+  },
+  "vis": 15
+}

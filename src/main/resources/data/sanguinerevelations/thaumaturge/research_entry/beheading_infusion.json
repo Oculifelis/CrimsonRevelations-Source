@@ -1,0 +1,51 @@
+{
+  "category": "sanguinerevelations:revelations",
+  "name": "research.sanguinerevelations.beheading_infusion.title",
+  "parents": [
+    "sanguinerevelations:execution_axe",
+    "thaumaturge:infusion_enchantment"
+  ],
+  "column": 4,
+  "row": 1,
+  "icons": [
+    "minecraft:skeleton_skull"
+  ],
+  "stages": [
+    {
+      "text": "research.sanguinerevelations.beheading_infusion.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:infusion",
+          "amount": 1
+        },
+        {
+          "type": "observation",
+          "category": "thaumaturge:infusion",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.sanguinerevelations.beheading_infusion.stage_1",
+      "recipes": [
+        "sanguinerevelations:infusion_enchanting/beheading"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:aversio",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:mortuus",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:humanus",
+      "amount": 2
+    }
+  ],
+  "complexity": 2
+}

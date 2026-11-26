@@ -1,0 +1,36 @@
+{
+  "type": "sanguinerevelations:infusion_enchanting",
+  "enchantment": "sanguinerevelations:chameleon",
+  "catalyst": {
+    "tag": "sanguinerevelations:enchantable/chameleon"
+  },
+  "components": [
+    {
+      "item": "minecraft:enchanted_book"
+    },
+    {
+      "item": "thaumaturge:quicksilver"
+    },
+    {
+      "item": "thaumaturge:rare_earth"
+    }
+  ],
+  "aspects": [
+    {
+      "aspect": "thaumaturge:cognitio",
+      "amount": 60
+    },
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 60
+    },
+    {
+      "aspect": "thaumaturge:vacuos",
+      "amount": 20
+    }
+  ],
+  "instability": 2,
+  "research": {
+    "entry": "sanguinerevelations:chameleon_infusion"
+  }
+}
