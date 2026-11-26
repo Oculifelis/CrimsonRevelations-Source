@@ -1,0 +1,18 @@
+{
+  "category": "sanguinerevelations:revelations",
+  "name": "research.sanguinerevelations.scanned/cultist_archer.title",
+  "column": -2,
+  "row": 0,
+  "meta": [
+    "hex",
+    "hidden"
+  ],
+  "icons": [
+    "sanguinerevelations:cultist_archer_spawn_egg"
+  ],
+  "stages": [
+    {
+      "text": "research.sanguinerevelations.scanned/cultist_archer.stage_0"
+    }
+  ]
+}

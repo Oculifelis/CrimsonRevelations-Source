@@ -1,0 +1,43 @@
+{
+  "category": "sanguinerevelations:revelations",
+  "name": "research.sanguinerevelations.golem_mat_tallow.title",
+  "parents": [
+    "sanguinerevelations:dark_golemancy",
+    "thaumaturge:hedge_alchemy"
+  ],
+  "column": -6,
+  "row": 0,
+  "icons": [
+    "thaumaturge:tallow_block"
+  ],
+  "stages": [
+    {
+      "text": "research.sanguinerevelations.golem_mat_tallow.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:golemancy",
+          "amount": 1
+        }
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:ignis",
+      "amount": 2
+    },
+    {
+      "aspect": "thaumaturge:victus",
+      "amount": 2
+    },
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 2
+    }
+  ],
+  "complexity": 2,
+  "meta": [
+    "round"
+  ]
+}

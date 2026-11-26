@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "sanguinerevelations:crimson_ranger"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "sanguinerevelations:crimson_ranger"
+      }
+    ]
+  }
+}

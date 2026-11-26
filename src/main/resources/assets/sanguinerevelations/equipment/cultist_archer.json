@@ -1,0 +1,26 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "sanguinerevelations:cultist_archer",
+        "dyeable": {
+          "color_when_undyed": -7460053
+        }
+      },
+      {
+        "texture": "sanguinerevelations:cultist_archer_chain"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "sanguinerevelations:cultist_archer",
+        "dyeable": {
+          "color_when_undyed": -7460053
+        }
+      },
+      {
+        "texture": "sanguinerevelations:cultist_archer_chain"
+      }
+    ]
+  }
+}

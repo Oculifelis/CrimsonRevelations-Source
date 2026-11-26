@@ -1,0 +1,50 @@
+{
+  "category": "sanguinerevelations:revelations",
+  "name": "research.sanguinerevelations.vis_attunement_infusion.title",
+  "parents": [
+    "sanguinerevelations:beheading_infusion"
+  ],
+  "column": 6,
+  "row": 0,
+  "icons": [
+    "thaumaturge:fabric"
+  ],
+  "stages": [
+    {
+      "text": "research.sanguinerevelations.vis_attunement_infusion.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:infusion",
+          "amount": 1
+        },
+        {
+          "type": "observation",
+          "category": "thaumaturge:infusion",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.sanguinerevelations.vis_attunement_infusion.stage_1",
+      "recipes": [
+        "sanguinerevelations:infusion_enchanting/vis_attunement"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:auram",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:vinculum",
+      "amount": 2
+    }
+  ],
+  "complexity": 2
+}

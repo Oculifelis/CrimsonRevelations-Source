@@ -1,0 +1,52 @@
+{
+  "category": "sanguinerevelations:revelations",
+  "name": "research.sanguinerevelations.special_runic_baubles.title",
+  "parents": [
+    "sanguinerevelations:runic_baubles"
+  ],
+  "column": -4,
+  "row": 7,
+  "icons": [
+    "sanguinerevelations:runic_ring_charged"
+  ],
+  "stages": [
+    {
+      "text": "research.sanguinerevelations.special_runic_baubles.stage_0",
+      "obtain": [
+        {
+          "items": [
+            "sanguinerevelations:protection_ring"
+          ],
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.sanguinerevelations.special_runic_baubles.stage_1",
+      "recipes": [
+        "sanguinerevelations:infusion/runic_ring_charged",
+        "sanguinerevelations:infusion/runic_ring_regen",
+        "sanguinerevelations:infusion/runic_amulet_emergency",
+        "sanguinerevelations:infusion/runic_girdle_kinetic"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:praemunio",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 2
+    }
+  ],
+  "complexity": 3,
+  "meta": [
+    "hidden"
+  ]
+}

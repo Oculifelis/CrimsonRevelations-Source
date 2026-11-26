@@ -10,3 +10,4 @@ build.log
 server-boot.log
 run_client.log*
 tools/reference/
+neoforge-1.21.1/libs/*.jar

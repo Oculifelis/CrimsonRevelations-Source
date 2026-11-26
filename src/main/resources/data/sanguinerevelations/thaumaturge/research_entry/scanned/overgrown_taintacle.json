@@ -1,0 +1,18 @@
+{
+  "category": "sanguinerevelations:revelations",
+  "name": "research.sanguinerevelations.scanned/overgrown_taintacle.title",
+  "column": -1,
+  "row": -1,
+  "meta": [
+    "hex",
+    "hidden"
+  ],
+  "icons": [
+    "sanguinerevelations:overgrown_taintacle_spawn_egg"
+  ],
+  "stages": [
+    {
+      "text": "research.sanguinerevelations.scanned/overgrown_taintacle.stage_0"
+    }
+  ]
+}

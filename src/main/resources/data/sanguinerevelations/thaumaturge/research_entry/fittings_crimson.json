@@ -1,0 +1,54 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "casters_gauntlet"
+    }
+  ],
+  "category": "casters_gauntlet:casters_gauntlet",
+  "name": "research.sanguinerevelations.fittings_crimson.title",
+  "parents": [
+    "casters_gauntlet:fittings_gold",
+    "sanguinerevelations:basic_crimson_armory"
+  ],
+  "column": 2,
+  "row": 2,
+  "icons": [
+    "sanguinerevelations:finger_caps_crimson"
+  ],
+  "stages": [
+    {
+      "text": "research.sanguinerevelations.fittings_crimson.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "casters_gauntlet:casters_gauntlet",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.sanguinerevelations.fittings_crimson.stage_0",
+      "recipes": [
+        "sanguinerevelations:casters_gauntlet/finger_caps_crimson",
+        "sanguinerevelations:casters_gauntlet/focus_setting_crimson",
+        "sanguinerevelations:casters_gauntlet/gauntlet_crimson_greatwood"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:metallum",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:alienis",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 2
+    }
+  ],
+  "complexity": 2
+}

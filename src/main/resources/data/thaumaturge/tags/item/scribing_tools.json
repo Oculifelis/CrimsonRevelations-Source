@@ -1,8 +1,8 @@
 {
   "values": [
-    "crimsonrevelations:knowledge_scribing_tools",
-    "crimsonrevelations:sanitation_scribing_tools",
-    "crimsonrevelations:technomancer_scribing_tools",
-    "crimsonrevelations:primordial_scribing_tools"
+    "sanguinerevelations:knowledge_scribing_tools",
+    "sanguinerevelations:sanitation_scribing_tools",
+    "sanguinerevelations:technomancer_scribing_tools",
+    "sanguinerevelations:primordial_scribing_tools"
   ]
 }

@@ -23,6 +23,10 @@ dependencies {
     compileOnly files('libs/jei-26.1.2-common-api-29.47.0.111.jar')
     implementation files('libs/curios-neoforge-15.0.0+26.1.2.jar')
     runtimeOnly files('libs/lithostitched-1.8.1-neoforge-26.1.jar')
+    // Caster's Gauntlet (ARR, never committed or shipped) is optional: only the dev run loads it, to test compat/GauntletBonus.
+    if (file('libs/casters_gauntlet-26.1.2-1.2.1.jar').exists() && !project.hasProperty('noCG')) {
+        runtimeOnly files('libs/casters_gauntlet-26.1.2-1.2.1.jar')
+    }
 }
 
 neoForge {
@@ -35,13 +39,17 @@ neoForge {
             jvmArgument '-Xmx3G'
             // Development-only automated client check: tools/run_client_test.sh (./gradlew runClient -Pautotest=1)
             if (project.hasProperty('autotest')) {
-                systemProperty 'crimsonrevelations.autotest', project.property('autotest').toString()
+                systemProperty 'sanguinerevelations.autotest', project.property('autotest').toString()
             }
         }
         server {
             server()
             gameDirectory = project.file('run/server')
             programArgument '--nogui'
+            // Development-only headless Thaumaturge check: ./gradlew runServer -Pcompatcheck=<out.json> (CRCompatCheck)
+            if (project.hasProperty('compatcheck')) {
+                systemProperty 'sanguinerevelations.compatcheck', project.property('compatcheck').toString()
+            }
         }
         configureEach {
             systemProperty 'forge.logging.markers', ''
@@ -78,3 +86,12 @@ neoForge.ideSyncTask generateModMetadata
 tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8'
 }
+
+// LGPL-3.0-or-later: the licence text and credits ship in the jar's META-INF
+tasks.named('jar') {
+    from([file('LICENSE'), file('COPYING'), file('CREDITS.md')]) {
+        into 'META-INF'
+    }
+}
+
+apply from: "gradle/oldns-check.gradle"

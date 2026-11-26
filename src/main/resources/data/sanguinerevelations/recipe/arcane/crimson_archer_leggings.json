@@ -1,0 +1,22 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [],
+  "key": {
+    "P": "sanguinerevelations:crimson_plate",
+    "F": "sanguinerevelations:crimson_fabric",
+    "B": "thaumaturge:girdle_mundane"
+  },
+  "pattern": [
+    "PBP",
+    "P P",
+    "F F"
+  ],
+  "research": {
+    "entry": "sanguinerevelations:basic_crimson_armory",
+    "stage": 0
+  },
+  "result": {
+    "id": "sanguinerevelations:crimson_archer_leggings"
+  },
+  "vis": 40
+}

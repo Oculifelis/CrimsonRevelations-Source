@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_table",
+  "table": "sanguinerevelations:entities/cultist_materials",
+  "conditions": [
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "sanguinerevelations:entities/cultist_archer"
+    }
+  ]
+}

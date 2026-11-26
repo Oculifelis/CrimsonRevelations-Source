@@ -1,0 +1,14 @@
+{
+  "required": false,
+  "minVersion": "0.8.5",
+  "package": "com.sanguinerevelations.mixin.compat",
+  "plugin": "com.sanguinerevelations.mixin.compat.CompatMixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": [
+    "GauntletColorMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

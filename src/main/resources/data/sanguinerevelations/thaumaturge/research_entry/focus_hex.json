@@ -1,0 +1,48 @@
+{
+  "category": "sanguinerevelations:revelations",
+  "name": "research.sanguinerevelations.focus_hex.title",
+  "parents": [
+    "sanguinerevelations:dark_auromancy",
+    "thaumaturge:focus_curse"
+  ],
+  "column": -3,
+  "row": -5,
+  "icons": [
+    "focus:sanguinerevelations:hex"
+  ],
+  "stages": [
+    {
+      "text": "research.sanguinerevelations.focus_hex.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:auromancy",
+          "amount": 1
+        },
+        {
+          "type": "observation",
+          "category": "thaumaturge:auromancy",
+          "amount": 1
+        }
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:mortuus",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:aversio",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:alkimia",
+      "amount": 2
+    }
+  ],
+  "complexity": 2,
+  "meta": [
+    "reverse"
+  ]
+}

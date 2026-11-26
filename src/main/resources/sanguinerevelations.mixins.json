@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "com.sanguinerevelations.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "CultistPortalsMixin",
+    "InfusionMatcherMixin"
+  ],
+  "client": [
+    "client.WindowNoFocusMixin"
+  ],
+  "server": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

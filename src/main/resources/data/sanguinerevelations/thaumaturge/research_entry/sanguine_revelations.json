@@ -1,0 +1,57 @@
+{
+  "category": "sanguinerevelations:revelations",
+  "name": "research.sanguinerevelations.sanguine_revelations.title",
+  "parents": [
+    "thaumaturge:crimson_rites"
+  ],
+  "column": 0,
+  "row": 0,
+  "icons": [
+    "sanguinerevelations:embellished_crimson_fabric"
+  ],
+  "stages": [
+    {
+      "text": "research.sanguinerevelations.sanguine_revelations.stage_0",
+      "obtain": [
+        {
+          "items": [
+            "sanguinerevelations:crimson_fabric"
+          ],
+          "amount": 1
+        },
+        {
+          "items": [
+            "sanguinerevelations:crimson_plate"
+          ],
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.sanguinerevelations.sanguine_revelations.stage_1",
+      "recipes": [
+        "sanguinerevelations:arcane/embellished_crimson_fabric",
+        "sanguinerevelations:arcane/crimson_cult_banner"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:humanus",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:alienis",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:tenebrae",
+      "amount": 3
+    }
+  ],
+  "complexity": 1,
+  "meta": [
+    "round",
+    "hidden"
+  ]
+}

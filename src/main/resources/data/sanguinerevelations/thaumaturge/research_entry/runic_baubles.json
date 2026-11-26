@@ -1,0 +1,56 @@
+{
+  "category": "sanguinerevelations:revelations",
+  "name": "research.sanguinerevelations.runic_baubles.title",
+  "parents": [
+    "thaumaturge:runic_shielding"
+  ],
+  "column": -6,
+  "row": 7,
+  "icons": [
+    "sanguinerevelations:runic_ring"
+  ],
+  "stages": [
+    {
+      "text": "research.sanguinerevelations.runic_baubles.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:infusion",
+          "amount": 1
+        },
+        {
+          "type": "observation",
+          "category": "thaumaturge:infusion",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.sanguinerevelations.runic_baubles.stage_1",
+      "recipes": [
+        "sanguinerevelations:infusion/runic_ring",
+        "sanguinerevelations:infusion/runic_amulet",
+        "sanguinerevelations:infusion/runic_girdle"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:praemunio",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 2
+    }
+  ],
+  "complexity": 2,
+  "meta": [
+    "round",
+    "hidden"
+  ]
+}
