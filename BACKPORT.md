@@ -1,4 +1,4 @@
-# Sanguine Revelations for 1.21.1
+# Minecraft 1.21.1 version
 
 This folder builds the 1.21.1 NeoForge version of the mod against Thaumaturge 1.1.0 for 1.21.1. It is a copy of the
 26.1.2 source with the 1.21.1 API changes made by hand. The 26.1.2 project in the repo root is the main line; changes

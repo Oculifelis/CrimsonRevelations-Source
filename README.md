@@ -1,6 +1,6 @@
-# Sanguine Revelations
+# Source code
 
-Source code of Sanguine Revelations, a Minecraft mod by Oculifelis.
+Source code of a Minecraft mod by Oculifelis.
 
 The mod is on CurseForge: https://www.curseforge.com/projects/1806416
 
