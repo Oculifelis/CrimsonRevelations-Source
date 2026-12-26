@@ -1,8 +1,8 @@
-# Sanguine Revelations: credits and licences
+# Credits and licences
 
 Copyright (C) 2026 Oculifelis.
 
-From the first version after 0.8.0, Sanguine Revelations' code and Oculifelis's own art are licensed under the **GNU
+From the first version after 0.8.0, the mod's code and Oculifelis's own art are licensed under the **GNU
 Lesser General Public License, version 3 or any later version** (`LGPL-3.0-or-later`). The LGPL text is in `LICENSE`
 and the GPL it builds on is in `COPYING`. Both ship in the jar's `META-INF` with this file. Versions up to 0.8.0 were
 released under CC BY-NC-SA 4.0.
@@ -24,7 +24,7 @@ Crimson Revelations.
 ## Thaumaturge by Leclowndu93150 and contributors
 The textures below are drawn on, recoloured from or edited from Thaumaturge's own art.
 Thaumaturge's authors keep their rights to that art. **The LGPL does not cover these textures**, and nobody may take
-them out of Sanguine Revelations under the LGPL. All paths are under `assets/sanguinerevelations/textures/`, each a
+them out of the mod under the LGPL. All paths are under `assets/sanguinerevelations/textures/`, each a
 `.png`.
 
 - `block/golem_crimson_plate`

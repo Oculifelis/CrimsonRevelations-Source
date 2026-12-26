@@ -13,7 +13,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
-/** The infusion matrix also looks for Sanguine Revelations' infusion enchanting (Beheading, Chameleon, Vis Attunement), before Thaumaturge's own recipe types. */
+/** The infusion matrix also looks for this mod's infusion enchanting (Beheading, Chameleon, Vis Attunement), before Thaumaturge's own recipe types. */
 @Mixin(value = InfusionRecipeMatcher.class, remap = false)
 public abstract class InfusionMatcherMixin {
     @Shadow

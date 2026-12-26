@@ -9,7 +9,7 @@ displayName="${mod_name}"
 authors="Oculifelis (port to Thaumaturge); IcarussOne, ACGaming, PessiMysterio, fakeginkgo, John_Carver (New Crimson Revelations); MobiusFlip (Crimson Revelations)"
 credits="Port of New Crimson Revelations 1.6.0 (Thaumcraft 6) by IcarussOne and the Thaumic Modding Team, itself continuing MobiusFlip's Crimson Revelations (MIT). No original textures, models or sounds are used (they are All Rights Reserved); all art is new. Textures based on Thaumaturge, Minecraft or Create: Alloyed art keep their owners' terms (see CREDITS.md). Thaumaturge by Leclowndu93150 and contributors."
 description='''
-Sanguine Revelations is a port of New Crimson Revelations (Thaumcraft 6 addon) to Thaumaturge on NeoForge 26.1.2: research more about the Crimson Cult, its gear, its archers, its magic and its places.
+A port of New Crimson Revelations (Thaumcraft 6 addon) to Thaumaturge on NeoForge 26.1.2: research more about the Crimson Cult, its gear, its archers, its magic and its places.
 '''
 
 [[mixins]]

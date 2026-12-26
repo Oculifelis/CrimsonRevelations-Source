@@ -23,7 +23,7 @@ import net.neoforged.neoforge.event.entity.EntityAttributeCreationEvent;
 import org.slf4j.Logger;
 
 /**
- * Sanguine Revelations for Thaumaturge (NeoForge 26.1.2): a port of New Crimson Revelations (Thaumcraft 6; IcarussOne
+ * Entry point for Thaumaturge (NeoForge 26.1.2): a port of New Crimson Revelations (Thaumcraft 6; IcarussOne
  * and the Thaumic Modding Team, after MobiusFlip's Crimson Revelations). LGPL-3.0-or-later, see CREDITS.md.
  */
 @Mod(SanguineRevelations.MODID)
